@@ -1,3 +1,3 @@
 # demo
-a demo repository \n
+a demo repository /n
 Author - Neekita 
